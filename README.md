@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/0008-string-to-integer-atoi) |
+| [1844-replace-all-digits-with-characters](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Array
 |  |
