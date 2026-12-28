@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3894-traffic-signal-color](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
