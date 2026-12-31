@@ -97,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Akshat-Tiwari9363/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
